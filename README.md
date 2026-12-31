@@ -3,7 +3,6 @@
 A stochastic modelling study of collective behaviour using continuous-time Markov chains and Gillespie simulation.
 
 **Authors:** Francesco Arezzo, Marco Mangini and Leonardo Benedetti  
-**Course:** Stochastic Processes and Simulation (30561), Bocconi University, academic year 2026/27.
 
 ## Overview
 
